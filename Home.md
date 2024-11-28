@@ -1,0 +1,8 @@
+Welcome to the Data2025 wiki!
+
+# We will use leading edge data tools for this project:
+
+* motherduck https://app.motherduck.com/
+* streamlit https://streamlit.io/
+* dlt https://dlthub.com/
+* blue alliance api https://www.thebluealliance.com/apidocs/v3
