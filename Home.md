@@ -7,7 +7,7 @@ Welcome to the Data2025 wiki!
 * dlt https://dlthub.com/
 * blue alliance api https://www.thebluealliance.com/apidocs/v3
 * polars https://pola.rs/
-* julius.ai https://julius.ai/
+* pandas https://pandas.pydata.org/
 
 # Amateur Sketch
 ![System Overview](https://i.postimg.cc/fRDbFpyv/Screenshot-2024-12-08-101601.png)
