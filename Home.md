@@ -9,5 +9,5 @@ Welcome to the Data2025 wiki!
 * polars https://pola.rs/
 * julius.ai https://julius.ai/
 
-# System Overview
+# Amateur Sketch
 ![System Overview](https://i.postimg.cc/fRDbFpyv/Screenshot-2024-12-08-101601.png)
