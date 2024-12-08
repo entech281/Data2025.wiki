@@ -8,6 +8,7 @@ Welcome to the Data2025 wiki!
 * blue alliance api https://www.thebluealliance.com/apidocs/v3
 * polars https://pola.rs/
 * pandas https://pandas.pydata.org/
+* pytest https://docs.pytest.org/en/stable/
 
 # Amateur Sketch
 ![System Overview](https://i.postimg.cc/fRDbFpyv/Screenshot-2024-12-08-101601.png)
