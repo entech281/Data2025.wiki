@@ -8,3 +8,6 @@ Welcome to the Data2025 wiki!
 * blue alliance api https://www.thebluealliance.com/apidocs/v3
 * polars https://pola.rs/
 * julius.ai https://julius.ai/
+
+# System Overview
+![System Overview](https://i.postimg.cc/fRDbFpyv/Screenshot-2024-12-08-101601.png)
